@@ -1,28 +1,50 @@
 # Machine Learning Practice
 
-Welcome to my Machine Learning Practice repository!
+A hands-on repository documenting my journey of learning Machine Learning through Python, practical implementations, and Jupyter Notebooks.
 
-This repository contains my beginner-friendly learning journey in Machine Learning, including algorithms, Python implementations, practical examples, and notes.
+## 📚 Learning Progress
 
-## Topics Covered
+### 01. Supervised Learning
 
-- Supervised Learning
-- Unsupervised Learning
-- Reinforcement Learning
-- Semi-Supervised Learning
+Currently Learning
 
-## Learning Progress
+#### Linear Regression
+- Simple Linear Regression
+- Understanding Input (X) and Output (y)
+- Training a Machine Learning Model
+- Making Predictions using `predict()`
+- Understanding `fit()` method
+- Data Visualization using Matplotlib
+- Implementing Linear Regression with Scikit-learn
 
-Currently learning **Supervised Learning**, starting with Simple Linear Regression.
-
-## Tools & Technologies
+## 🛠️ Technologies & Tools
 
 - Python
 - NumPy
 - Matplotlib
 - Scikit-learn
-- Jupyter Notebook / Google Colab
+- Jupyter Notebook
+- Google Colab
+- Git & GitHub
 
-## Goal
+## 📂 Repository Structure
 
-To understand Machine Learning algorithms step by step and build practical implementations.
+```text
+Machine-Learning-Practice/
+│
+├── 01_Supervised_Learning/
+│   └── 01_Linear_Regression/
+│       └── 01_Simple_Linear_Regression/
+│           ├── 01_Simple_Linear_Regression.ipynb
+│           └── README.md
+│
+└── README.md
+```
+
+## 🎯 Objective
+
+My goal is to understand Machine Learning algorithms step by step, implement them using Python, and build a strong foundation through practical learning.
+
+---
+
+**Learning in Progress 🚀**
